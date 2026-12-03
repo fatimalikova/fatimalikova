@@ -110,6 +110,17 @@ flowchart LR
 - Repository: [ayselmsyv/Manext](https://github.com/ayselmsyv/Manext)
 ---
 
+### MediLife AI — AI-Powered Medication Management
+Hackathon MVP · Python, FastAPI, JavaScript, Google Gemini, SQLite, Render
+
+* **Problem:** Patients, especially elderly people and those with chronic conditions, often forget doses, struggle with complex schedules, and run out of medication unexpectedly.
+* **Solution:** Built an AI-powered platform around **Şəfa**, an Azerbaijani-language assistant that manages medication routines through voice, text, and image (Ask it → Scan it → Track it).
+* **Architecture:** FastAPI backend with a vanilla HTML/CSS/JavaScript frontend. Gemini handles multimodal AI, with Mini RAG for context and function calling to trigger backend actions such as intake confirmation and inventory queries.
+* **Key features:** Azerbaijani voice assistant, smart medication calendar, inventory monitoring, AI medication scanner (multimodal OCR), smart reminders, and simulated pharmacy and Auto-Pay workflows.
+* **Responsible AI:** AI does not diagnose or prescribe; extracted medication data requires user verification; pharmacy and payment flows are simulated in the MVP.
+* **Repository:** [ayselmsyv/MediLife](https://github.com/ayselmsyv/MediLife)
+---
+
 ### Web-based Appointment Booking System
 *ASP.NET Core Web API · SQL Server · SignalR*
 
