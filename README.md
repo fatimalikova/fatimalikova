@@ -88,15 +88,21 @@ flowchart LR
 - Backed by 57 automated tests; shipped with Docker support and Swagger API docs.
 - Repository: [ElgunTech/team1-smart-transit-baku](https://github.com/ElgunTech/team1-smart-transit-baku)
 
-```mermaid
-flowchart LR
-    PH["Passenger Phone<br/>Crowd Reports · Live GPS"] --> API["FastAPI Backend"]
-    SIM["Bus Simulator<br/>233 lines · ~980 buses"] --> API
-    OD["opendata.az<br/>Lines + Stops"] --> API
-    API --> ENG["Analytics Engine<br/>Crowd Score · Anomaly · ETA"]
-    ENG --> DB["SQLite"]
-    ENG --> OP["Operator Dashboard<br/>Alerts · Extra Bus Dispatch"]
-```
+### PaniGo — Urban Crisis & Crowd Evacuation Engine
+*Digital Challenge Cup · Team Project · React, TypeScript, Node.js, Socket.IO, SQLite, Docker*
+
+- Real-time crisis-response system for earthquakes, floods, and industrial accidents: routes citizens to the
+  nearest safe shelter, collects **SOS signals**, and surfaces crisis hotspots to dispatchers.
+- **Citizen app:** live shelter occupancy, pedestrian evacuation routing, one-tap SOS with live responder
+  tracking, and automatic re-routing when a road closes or a shelter fills up.
+- **Dispatcher center:** live SOS stream, one-click nearest-unit assignment with road-based ETA, and a
+  critical-crisis algorithm that triggers a red alert.
+- Built on real Baku data (opendata.az, OpenStreetMap); includes accessibility mode, offline fallback routing,
+  and rate limiting against SOS flood attacks.
+- **My role:** QA, testing, and AI documentation (112 automated tests, load and flood tests).
+- Repository: [ElgunTech/panigo](https://github.com/ElgunTech/panigo)
+
+---
 
 ### Manext — AI-Assisted Urban Accessibility Reporting
 
